@@ -1,0 +1,94 @@
+{
+  "common": {
+    "appName": "Rock On",
+    "tagline": "Two players. Three tracks. Ten seconds. Guess.",
+    "signIn": "Sign in",
+    "signUp": "Sign up",
+    "signOut": "Sign out",
+    "back": "Back",
+    "cancel": "Cancel",
+    "loading": "Loading…",
+    "error": "Something went wrong"
+  },
+  "auth": {
+    "signIn": {
+      "title": "Welcome back",
+      "subtitle": "Sign in to play",
+      "emailLabel": "Email",
+      "passwordLabel": "Password",
+      "submit": "Sign in",
+      "magicTab": "Magic link",
+      "passwordTab": "Password",
+      "magicSubmit": "Send magic link",
+      "magicSent": "Check your inbox for a sign-in link.",
+      "noAccount": "No account?",
+      "createOne": "Create one",
+      "forgot": "Forgot password?",
+      "invalid": "Invalid credentials"
+    },
+    "signUp": {
+      "title": "Create account",
+      "subtitle": "Pick a strong password (8+ characters).",
+      "emailLabel": "Email",
+      "passwordLabel": "Password",
+      "submit": "Create account",
+      "haveAccount": "Have an account?",
+      "signInLink": "Sign in",
+      "passwordTooShort": "Password must be at least 8 characters",
+      "invalidEmail": "Invalid email address",
+      "duplicate": "Could not create account"
+    },
+    "reset": {
+      "requestTitle": "Reset your password",
+      "requestSubtitle": "Enter your email and we'll send you a link.",
+      "requestSubmit": "Send reset link",
+      "requestSent": "Check your inbox.",
+      "completeTitle": "Choose a new password",
+      "completeSubmit": "Update password"
+    },
+    "callback": {
+      "exchanging": "Signing you in…",
+      "error": "We couldn't complete that sign-in. Please try again."
+    }
+  },
+  "lobby": {
+    "title": "Lobby",
+    "onlineCount": "{count, plural, =1 {1 player online} other {# players online}}",
+    "findMatch": "Find a match",
+    "cancelSearch": "Cancel",
+    "searching": "Looking for an opponent…",
+    "found": "Match found!",
+    "alreadyInMatch": "You have a match in progress.",
+    "resume": "Resume match"
+  },
+  "select": {
+    "title": "Pick 3 tracks",
+    "subtitle": "Choose 3 tracks your opponent must guess.",
+    "myPicks": "Your picks",
+    "pick": "Pick",
+    "remove": "Remove",
+    "limitReached": "You already have 3 picks.",
+    "waitingOpponent": "Waiting for opponent to pick…",
+    "bothReady": "Both ready!",
+    "start": "Start match",
+    "exit": "Exit match"
+  },
+  "play": {
+    "round": "Round {current} of {total}",
+    "yourTurn": "Your turn — listen and guess",
+    "opponentTurn": "Opponent is guessing…",
+    "tap": "Tap to start the first round",
+    "submit": "Submit",
+    "correct": "Correct!",
+    "wrong": "Wrong",
+    "timeout": "Out of time",
+    "scoreboard": "Final score",
+    "you": "You",
+    "opponent": "Opponent",
+    "playAgain": "Back to lobby"
+  },
+  "presence": {
+    "opponentOnline": "Opponent online",
+    "opponentOffline": "Opponent offline"
+  }
+}
